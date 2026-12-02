@@ -388,7 +388,7 @@ loop with `zip()` to make a line chart for each measure.
 
 The results show a clear seasonal pattern that repeated across both
 years. Late arrivals peaked in the summer, reaching above 28% in July
-2025 and above 28% in July 202, and the lowest month was September 2025
+2025 and above 28% in July 2026, and the lowest month was September 2025
 at about 16%. There was also a second spike in December 2025 at around
 27%. Cancellations followed a different pattern and were highest in the
 winter, at about 5% in January 2026 and 3% in Janaury 2025, compared
