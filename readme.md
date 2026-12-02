@@ -640,7 +640,7 @@ weekday_late = completed_trips.groupby('weekday').agg({'arr_del15': 'mean'})
 </div>
 
 For this question, I chose a heatmap becuase it lets me compare two
-thongs at once, the day of the week and the hour of the day, in a single
+things at once, the day of the week and the hour of the day, in a single
 visulization. The darker shade of red represent a higher share of late
 arrivals. I used `isin()` to limit the chart of flights scheduled
 between 5 AM and 11 PM becuase most flights happen during those hours. I
