@@ -650,7 +650,7 @@ The heatmap shows that the time of day matters much more than day of the
 week. Flights scheduled for 5 AM were late only about 10% of the time
 and the share climbs steadily throughout the day to about 30% for
 flights scheduled around 8 PM. Sunday had the highest late rate,
-specifically aroudn 8 PM with about 40% of flights arriving late and the
+specifically around 8 PM with about 40% of flights arriving late and the
 best day was Friday at 5 AM.
 
 ## Conclusion
