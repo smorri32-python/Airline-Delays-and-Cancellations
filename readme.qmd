@@ -1,5 +1,5 @@
 ---
-title: "U.S. Final Delay Analysis"
+title: "U.S. Flight Delay Analysis"
 author: "Sean Morrison"
 format: gfm
 execute:
