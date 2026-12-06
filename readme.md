@@ -28,7 +28,7 @@ import seaborn as sns
 
 ## Loading in Data
 
-The project uses three files, `flights_sample.csv`,`airports.csv` and
+The project uses three files from the U.S Labor Bureau Statistics, `flights_sample.csv`,`airports.csv` and
 `airlines.csv`.
 
 ``` python
