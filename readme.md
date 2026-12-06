@@ -383,8 +383,7 @@ and used `agg()` to get the number of flights and the average of
 `arr_del15`, which equals the share of flights that were late because
 the column is 0 or 1. I calculated the cancellation rate from the full
 dataset, since cancelled flights are not in `completed` and used
-`pd.merge()` to put the two summaries side by side. I then used a for
-loop with `zip()` to make a line chart for each measure.
+`pd.merge()` to put the two summaries side by side.
 
 The results show a clear seasonal pattern that repeated across both
 years. Late arrivals peaked in the summer, reaching above 28% in July
